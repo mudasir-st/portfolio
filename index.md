@@ -114,23 +114,34 @@ using U.S. Census and ArcGIS Online data.
 
 <br>
 ### Web and Interactive Maps
-####  1. Ohio River NH₃-N Concentrations (1976–2024)
- 
-This interactive web map presents annual mean concentrations of ammonia as nitrogen (NH₃-N) mg/L in the Ohio River from 1976 to 2024. The project integrates Python-based data cleaning (see files and data in the repository), ArcGIS Pro for spatial processing, temporal analysis with time-enabled layers, and web GIS publishing via ArcGIS Online to visualize long-term water quality trends.
-<iframe 
-  src="https://univofillinois.maps.arcgis.com/apps/mapviewer/index.html?webmap=2fff2b5c34ba475aac118e481e43f316" 
-  width="700" 
-  height="500" 
-  frameborder="0" 
-  style="border:0;" 
-  allowfullscreen>
-</iframe>
 
+#### 1. Ohio River NH₃-N Concentrations (1976–2024)
 
+This interactive web map visualizes the spatial distribution and temporal variation of annual mean ammonia-nitrogen (NH₃-N) concentrations (mg/L) across the Ohio River and its tributaries from 1976 to 2024.
 
+The project integrates Python-based data cleaning, statistical aggregation, geospatial data management, temporal analysis, and web GIS publishing. A total of 9,671 quantified measurements were aggregated into 1,496 annual station-level records across 51 monitoring stations.
 
+The interactive map features annual time-lapse animation, standardized graduated-color symbology, and customized pop-ups displaying annual mean, minimum, maximum, standard deviation, and sample count.
+
+**Technologies and Skills:** Python, pandas, ArcGIS Pro, ArcGIS Online, geodatabase management, statistical analysis, temporal GIS, cartography, data QA/QC, and interactive web mapping.
+
+**Data Limitation:** Annual statistics exclude measurements below laboratory reporting limits. Results should therefore be interpreted considering sampling frequency and the exclusion of nondetects.
+
+<script type="module" src="https://js.arcgis.com/5.2/embeddable-components/"></script>
+
+<arcgis-embedded-map
+  style="display:block; height:600px; width:100%; max-width:100%;"
+  item-id="6febf67dcacc4ba382dc04fad7b7e48f"
+  theme="dark"
+  time-bar-enabled
+  legend-enabled
+  center="-84.74866282650967,38.638907093261054"
+  scale="4622324.434309"
+  portal-url="https://stanikzai-geo.maps.arcgis.com">
+</arcgis-embedded-map>
 
 <br>
+
 ## Geospatial Data Science Projects
 
 
