@@ -142,9 +142,26 @@ The interactive map features annual time-lapse animation, standardized graduated
 
 <br>
 
-## Geospatial Data Science Projects
 
+#### 2. Ohio River Water Quality Analytics Dashboard (1976–2024)
 
+An interactive geospatial analytics dashboard analyzing 9,671 quantified ammonia-nitrogen measurements across 51 monitoring stations and 17 rivers between 1976 and 2024.
+
+The dashboard integrates spatial visualization, dynamic statistical indicators, historical concentration trends, sampling frequency analysis, river comparisons, and interactive river, station, and year filters.
+
+**Technologies:** Python, ArcGIS Pro, ArcGIS Online, Hosted Feature Layer Views, ArcGIS Dashboards.
+
+[Open Interactive Dashboard in Full Screen](https://www.arcgis.com/apps/dashboards/d91cdad9ce56458fad078ee70f028f21)
+
+<iframe
+  src="https://www.arcgis.com/apps/dashboards/d91cdad9ce56458fad078ee70f028f21"
+  width="100%"
+  height="750"
+  style="border: none; border-radius: 6px;"
+  loading="lazy"
+  title="Ohio River Water Quality Analytics Dashboard"
+  allowfullscreen>
+</iframe>
 
 
 <br>
