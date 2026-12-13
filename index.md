@@ -123,7 +123,7 @@ The project integrates Python-based data cleaning, statistical aggregation, geos
 
 The interactive map features annual time-lapse animation, standardized graduated-color symbology, and customized pop-ups displaying annual mean, minimum, maximum, standard deviation, and sample count.
 
-**Technologies and Skills:** Python, pandas, ArcGIS Pro, ArcGIS Online, geodatabase management, statistical analysis, temporal GIS, cartography, data QA/QC, and interactive web mapping.
+**Skills:** Python, pandas, ArcGIS Pro, ArcGIS Online, geodatabase management, statistical analysis, temporal GIS, cartography, data QA/QC, and interactive web mapping.
 
 **Data Limitation:** Annual statistics exclude measurements below laboratory reporting limits. Results should therefore be interpreted considering sampling frequency and the exclusion of nondetects.
 
@@ -149,7 +149,7 @@ An interactive geospatial analytics dashboard analyzing 9,671 quantified ammonia
 
 The dashboard integrates spatial visualization, dynamic statistical indicators, historical concentration trends, sampling frequency analysis, river comparisons, and interactive river, station, and year filters.
 
-**Technologies:** Python, ArcGIS Pro, ArcGIS Online, Hosted Feature Layer Views, ArcGIS Dashboards.
+**Skills:** ArcGIS Pro, ArcGIS Online, ArcGIS Dashboards.
 
 [Open Interactive Dashboard in Full Screen](https://www.arcgis.com/apps/dashboards/d91cdad9ce56458fad078ee70f028f21)
 
