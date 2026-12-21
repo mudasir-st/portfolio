@@ -41,16 +41,45 @@
 
 ## About Me
 
-I am Mudasirullah Stanikzai, an environmental and geospatial data professional with over five years of experience in environmental and Earth sciences. My background combines environmental science, GIS, remote sensing, spatial analysis, and applied data analytics to investigate environmental conditions, assess natural resources, and support sustainability initiatives and data-driven decision-making.
+I am Mudasirullah Stanikzai, a GIS and Geospatial Data Professional with over five years of combined experience in geospatial analysis, Earth sciences, scientific research, and applied data analytics.
 
-Throughout my academic and professional career, I have applied geospatial technologies, quantitative methods, and data visualization techniques to environmental assessments, scientific research, and real-world analytical projects.
+My expertise includes GIS, remote sensing, spatial data management, cartography, geospatial data science, and workflow automation. I leverage geospatial technologies and programming to transform complex datasets into meaningful insights and practical solutions.
 
-I hold a Master's degree in Earth Resource Science and a Graduate Certificate in CyberGIS and Geospatial Data Science.
+I hold a Master's degree in Earth Resource Science, a Graduate Certificate in CyberGIS and Geospatial Data Science from the University of Illinois Urbana-Champaign.
 
 This portfolio showcases selected personal and academic projects in GIS, cartography, remote sensing, spatial analysis, and geospatial data science.  
 These projects represent only a portion of my technical experience and interests. To learn more about my work or discuss potential opportunities, please reach out through the **Contact** section.
 
 <br>
+
+
+
+## Certifications & Professional Credentials
+
+<div style="display: flex; align-items: center; gap: 20px; margin: 20px 0; flex-wrap: wrap;">
+
+  <a href="https://bcert.me/szy1zh28x" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/img/usgif-gcc.png"
+         alt="USGIF GEOINT Collegiate Certificate"
+         style="width: 120px;">
+  </a>
+
+  <div style="flex: 1; min-width: 200px;">
+    <strong>GEOINT Collegiate Certificate (GCC)</strong>
+    <br>
+    United States Geospatial Intelligence Foundation (USGIF)
+    <br>
+    Issued: October 2026
+    <br><br>
+    <a href="https://bcert.me/szy1zh28x" target="_blank" rel="noopener noreferrer">
+      Verify Credential ↗
+    </a>
+  </div>
+
+</div>
+
+---
+
 
 
 ## ArcGIS Projects
