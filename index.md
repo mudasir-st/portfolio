@@ -72,7 +72,7 @@ These projects represent only a portion of my technical experience and interests
 
     <p>University of Illinois Urbana-Champaign</p>
 
-    <p>Issued: 2025</p>
+    <p>Issued: 2026</p>
 
     <a href="https://www.credential.net/072e03fa-72bb-4a76-917b-73c9ec5a9470" target="_blank" rel="noopener noreferrer">
       Verify Credential ↗
