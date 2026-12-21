@@ -54,26 +54,51 @@ These projects represent only a portion of my technical experience and interests
 
 
 
+
 ## Certifications & Professional Credentials
 
-<div style="display: flex; align-items: center; gap: 20px; margin: 20px 0; flex-wrap: wrap;">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; margin: 25px 0;">
 
-  <a href="https://bcert.me/szy1zh28x" target="_blank" rel="noopener noreferrer">
-    <img src="./assets/img/usgif-gcc.png"
-         alt="USGIF GEOINT Collegiate Certificate"
-         style="width: 120px;">
-  </a>
+  <!-- University of Illinois Credential -->
+  <div style="border: 1px solid #ddd; border-radius: 8px; padding: 20px; text-align: center;">
 
-  <div style="flex: 1; min-width: 200px;">
-    <strong>GEOINT Collegiate Certificate (GCC)</strong>
-    <br>
-    United States Geospatial Intelligence Foundation (USGIF)
-    <br>
-    Issued: October 2026
-    <br><br>
+    <a href="https://www.credential.net/072e03fa-72bb-4a76-917b-73c9ec5a9470" target="_blank" rel="noopener noreferrer">
+      <img src="./assets/img/uiuc-certificate.png"
+           alt="CyberGIS and Geospatial Data Science Graduate Certificate"
+           style="width: 120px; height: 120px; object-fit: contain;">
+    </a>
+
+    <h3>Graduate Certificate in CyberGIS and Geospatial Data Science</h3>
+
+    <p>University of Illinois Urbana-Champaign</p>
+
+    <p>Issued: 2025</p>
+
+    <a href="https://www.credential.net/072e03fa-72bb-4a76-917b-73c9ec5a9470" target="_blank" rel="noopener noreferrer">
+      Verify Credential ↗
+    </a>
+
+  </div>
+
+  <!-- USGIF Credential -->
+  <div style="border: 1px solid #ddd; border-radius: 8px; padding: 20px; text-align: center;">
+
+    <a href="https://bcert.me/szy1zh28x" target="_blank" rel="noopener noreferrer">
+      <img src="./assets/img/usgif-gcc.png"
+           alt="USGIF GEOINT Collegiate Certificate"
+           style="width: 120px; height: 120px; object-fit: contain;">
+    </a>
+
+    <h3>GEOINT Collegiate Certificate (GCC)</h3>
+
+    <p>United States Geospatial Intelligence Foundation (USGIF)</p>
+
+    <p>Issued: October 2026</p>
+
     <a href="https://bcert.me/szy1zh28x" target="_blank" rel="noopener noreferrer">
       Verify Credential ↗
     </a>
+
   </div>
 
 </div>
@@ -82,7 +107,8 @@ These projects represent only a portion of my technical experience and interests
 
 
 
-## ArcGIS Projects
+
+## GIS Projects
 ### 1. Cartography and Static Maps
 
 
